@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Set the base styles for the entire application */
+body {
+  font-family: 'Inter', sans-serif; /* Make sure to import 'Inter' font in your public/index.html */
+  background-color: #0D0D0D;
+  color: #F0F0F0;
+  overflow-x: hidden;
+}
+
+/* Creates the signature gold gradient text effect */
+.gold-gradient-text {
+  background: linear-gradient(90deg, #FDB813, #FFB300);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom scrollbar for a more polished look */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0D0D0D;
+}
+::-webkit-scrollbar-thumb {
+    background: #FDB813;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #FFB300;
+}
