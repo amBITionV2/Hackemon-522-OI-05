@@ -174,7 +174,7 @@ function Gold() {
   const [isGiftModalOpen, setIsGiftModalOpen] = useState(false);
   const [receipt, setReceipt] = useState(null);
   const [userData, setUserData] = useState({
-    name: 'Aarav',
+    name: 'Arav',
     savings: 5000,
     totalInvested: 72350,
     goldBalance: 11.8523, // in grams
@@ -308,7 +308,7 @@ function Gold() {
                 Your Savings, <span className="gold-gradient-text">Now Golden.</span>
               </h1>
               <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-8">
-                Welcome back, {userData.name}. Seamlessly transfer your savings and convert them into timeless, secure 24K Digital Gold.
+                Welcome back!!! Seamlessly transfer your savings and convert them into timeless, secure 24K Digital Gold.
               </p>
             </motion.div>
           </div>
@@ -372,7 +372,7 @@ function Gold() {
       
       <footer className="bg-black/30 py-16 border-t border-yellow-500/10">
           <div className="container mx-auto px-6 text-center text-gray-500">
-              <p>&copy; {new Date().getFullYear()} Aura Gold. All Rights Reserved. Built for a Hackathon.</p>
+              <p>&copy; {new Date().getFullYear()} Aura Gold. All Rights Reserved.</p>
           </div>
       </footer>
     </div>
@@ -380,3 +380,24 @@ function Gold() {
 };
 
 export default Gold;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
